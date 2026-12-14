@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retry-after-kit"
+version = "0.1.0"
+description = "Dependency-free parsing of HTTP Retry-After headers with explicit wait limits."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["http", "retry-after", "rate-limit", "backoff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+retry_after_kit = ["py.typed"]
